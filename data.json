@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 08:30",
+ "generated_at": "2026-12-05 08:30",
  "items": [
   {
    "id": "6475f9bf-3db3-46fc-a87d-d066fc7e10a0",
@@ -956,6 +956,7 @@
     "AMM亞洲(轉載商傳媒)",
     "ENN台灣電報(轉載商傳媒)",
     "LIFE生活網(轉載商傳媒)",
+    "Meet創業小聚",
     "NEWS BUFFET",
     "PChome Online新聞(轉載商傳媒)",
     "YES新聞(轉載商傳媒)",
@@ -978,13 +979,14 @@
     "理財周刊(轉載商傳媒)",
     "福爾摩沙新聞(轉載商傳媒)",
     "科技聯盟(轉載商傳媒)",
+    "蕃新聞",
     "蕃新聞(轉載商傳媒)",
     "行銷人(轉載商傳媒)",
     "警政時報(轉載商傳媒)",
     "鄉民晚報(轉載自NEWS BUFFET)"
    ],
-   "count": 29,
-   "heat": 49,
+   "count": 31,
+   "heat": 55,
    "excerpt": "",
    "exposures": [
     {
@@ -1159,6 +1161,18 @@
      "date": "2026-11-24",
      "media": "創業小聚",
      "url": "https://meet.bnext.com.tw/blog/view/31253",
+     "kind": "original"
+    },
+    {
+     "date": "2026-12-02",
+     "media": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idEJwQVhMWjRmNWp4RldjeXNBeWd2RzBFdFQzREtnTFVXdnRGTzNucFZiNE02XzBBOVA2NFZqMVJwZ0ZmSEJRVW5rUVc4VlowNEE?oc=5",
+     "kind": "original"
+    },
+    {
+     "date": "2026-12-04",
+     "media": "Meet創業小聚",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtV054M2tIWlpPeFdiQnZNM3U5V29idTNHUWpDbzBTUHJxbU5wMEJCUnZnVG9SdHNuSWx3Y2pmamx5S3ZvR3RWTjhQZW1ZN0d3WE80?oc=5",
      "kind": "original"
     }
    ]
@@ -1356,7 +1370,7 @@
  ],
  "totals": {
   "releases": 11,
-  "exposures": 172,
+  "exposures": 174,
   "media": 84,
   "brands": 6
  }
